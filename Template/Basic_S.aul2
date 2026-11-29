@@ -533,7 +533,7 @@ effect.name=Applies image loop to the inner part of the object, the inside of th
 
 [Tips.小数ぼかし@Basic_S]
 effect.name=Blur filter that can apply a fractional blur radius.
-縦横比=Positive: Horizontally long / Negative: Vertically long
+縦横比=Positive: horizontally long / Negative: vertically long
 
 [縁取りα@Basic_S]
 縁取りα@Basic_S=Border Alpha@Basic_S
@@ -568,7 +568,7 @@ effect.name=Blur filter that can apply a fractional blur radius.
 
 [Tips.四角縁取り@Basic_S]
 effect.name=Border with square corners.
-縦横比=Positive: Vertically long / Negative: Horizontally long
+縦横比=Positive: vertically long / Negative: horizontally long
 
 [内側シャドウ@Basic_S]
 内側シャドウ@Basic_S=Inner Shadow@Basic_S
@@ -1007,7 +1007,7 @@ effect.name=Generates rectangles and round-cornered squares. The width and heigh
 背景透明度=The transparency of the internal area when the line width is small
 水平揃え=-100: Right / 0: Center / +100: Left
 垂直揃え=-100: Bottom / 0: Center / +100: Top
-丸角縦横比=Positive: Vertically long / Negative: Horizontally long
+丸角縦横比=Positive: vertically long / Negative: horizontally long
 丸角縦横比固定=When adjusting the corner radius if the size is small compared to the radius, this fixes the aspect ratio of the rounded corners.
 
 [楕円@Basic_S]

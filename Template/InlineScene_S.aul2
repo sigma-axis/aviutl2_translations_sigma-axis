@@ -23,8 +23,8 @@ Inline Scene の開始終了は，"クリッピングオブジェクト" や "�
 ; > [InlineScene_S読み出し / 音声] キャッシュ名: "scene1", 場所: 61 F (1.00 s) / Layer 7 (Root).
 
 キャッシュ名=Cache name
-場所=Position at
-検出箇所=Detected at
+場所=Position
+検出箇所=Detected
 画像=Video
 音声=Audio
 
