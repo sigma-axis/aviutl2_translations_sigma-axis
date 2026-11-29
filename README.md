@@ -26,6 +26,7 @@ Currently this repository contains files for the following languages. Note that 
 1.  [Border_S](https://github.com/sigma-axis/aviutl2_Border_S)
 1.  [ColoredCollar_S](https://github.com/sigma-axis/aviutl2_script_ColoredCollar_S)
 1.  [ColorSolid_S](https://github.com/sigma-axis/aviutl2_script_ColorSolid_S)
+1.  [Dither_S](https://github.com/sigma-axis/aviutl2_script_Dither_S)
 1.  [GroundShadow2_S](https://github.com/sigma-axis/aviutl2_script_GroundShadow2_S)
 1.  [Histogram_S](https://github.com/sigma-axis/aviutl2_script_Histogram_S)
 1.  [InlineScene_S](https://github.com/sigma-axis/aviutl2_InlineScene_S)
@@ -49,7 +50,7 @@ Currently this repository contains files for the following languages. Note that 
 
   http://spring-fragrance.mints.ne.jp/aviutl
 
-  - Confirmed to work on: `2.1.18a`
+  - Confirmed to work on: `2.1.20`
 
 ##  Installation
 
@@ -60,6 +61,10 @@ Currently this repository contains files for the following languages. Note that 
 1.  Select the language in the language setting menu.
 
 ##  Update History
+
+- **r61** (2026-11-30)
+
+  - \[English\] Added support for the script [Dither_S](https://github.com/sigma-axis/aviutl2_script_Dither_S).
 
 - **r60** (2026-11-14)
 

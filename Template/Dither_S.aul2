@@ -1,0 +1,235 @@
+;===============================================================
+; Target: Dither_S (https://github.com/sigma-axis/aviutl2_script_Dither_S)
+; Target Version: v1.00
+; Language: English
+; Translator(s):
+;   sigma-axis (https://github.com/sigma-axis)
+
+[ディザ減色σ@Dither_S]
+ディザ減色σ@Dither_S=Dither Color Reduction S@Dither_S
+色空間=Color Space
+諧調数1=Steps 1
+諧調数2=Steps 2
+諧調数3=Steps 3
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+成分1個別設定=Separate Settings 1
+成分2個別設定=Separate Settings 2
+成分3個別設定=Separate Settings 3
+その他=Misc
+
+[Tips.ディザ減色σ@Dither_S]
+effect.name=Reduces image color components to stepped levels using the selected dithering pattern.
+諧調数1=Number of steps from 0% to 100%.
+諧調数2=Number of steps from 0% to 100%.
+諧調数3=Number of steps from 0% to 100%.
+ドットサイズ=Pattern magnification
+X=Offset of the pattern
+Y=Offset of the pattern
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
+comp1::ドットサイズ=Pattern magnification
+comp1::X=Offset of the pattern
+comp1::Y=Offset of the pattern
+comp1::回転=Pattern rotation angle
+comp2::ドットサイズ=Pattern magnification
+comp2::X=Offset of the pattern
+comp2::Y=Offset of the pattern
+comp2::回転=Pattern rotation angle
+comp3::ドットサイズ=Pattern magnification
+comp3::X=Offset of the pattern
+comp3::Y=Offset of the pattern
+comp3::回転=Pattern rotation angle
+
+[透明度ディザσ@Dither_S]
+透明度ディザσ@Dither_S=Dither Alpha Reduction S@Dither_S
+諧調数=Steps
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+その他=Misc
+
+[Tips.透明度ディザσ@Dither_S]
+effect.name=Applies the selected dithering pattern to the alpha channel.
+諧調数=Number of steps from 0% to 100%.
+ドットサイズ=Pattern magnification
+X=Offset of the pattern
+Y=Offset of the pattern
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
+
+[ディザポリトーンσ@Dither_S]
+ディザポリトーンσ@Dither_S=Dither Polytone S@Dither_S
+強さ=Intensity
+色設定=Color Settings
+暗い色=Dark Color
+中間色=Mid Color
+明るい色=Light Color
+パターン設定=Pattern Settings
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+その他=Misc
+
+[Tips.ディザポリトーンσ@Dither_S]
+effect.name=Applies a brightness-based gradient using the selected dithering pattern.
+強さ=Overall filter intensity
+暗い色=Color for 0% brightness (black)
+明るい色=Color for 100% brightness (white)
+ドットサイズ=Pattern magnification
+X=Pattern offset
+Y=Pattern offset
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
+
+[ディザマスクσ@Dither_S]
+ディザマスクσ@Dither_S=Dither Mask S@Dither_S
+透明度=Transparency
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+その他=Misc
+
+[Tips.ディザマスクσ@Dither_S]
+effect.name=Masks transparency using the selected dithering pattern.
+透明度=Transparent area ratio
+ドットサイズ=Pattern magnification
+X=Pattern offset
+Y=Pattern offset
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
+
+[ディザ斜めクリッピングσ@Dither_S]
+ディザ斜めクリッピングσ@Dither_S=Dither Clipping (Angle) S@Dither_S
+諧調数=Steps
+中心X=X Offset
+中心Y=Y Offset
+角度=Angle
+ぼかし=Blur
+幅=Width
+補間方法=Interpolation
+線形補間=Linear
+エルミート補間=Hermite
+アンカー基準=Origin of Anchors
+回転中心=Rotation Center
+左上=Top Left
+上=Top
+右上=Top Right
+左=Left
+中央=Center
+右=Right
+左下=Bottom Left
+下=Bottom
+右下=Bottom Right
+パターン設定=Pattern Settings
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+その他=Misc
+
+[Tips.ディザ斜めクリッピングσ@Dither_S]
+effect.name=Applies the selected dithering pattern to the blur area of angle clipping.
+諧調数=Number of steps from 0% to 100%.
+ドットサイズ=Pattern magnification
+X=Pattern offset
+Y=Pattern offset
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
+
+[ディザ境界ぼかしσ@Dither_S]
+ディザ境界ぼかしσ@Dither_S=Dither Border Blur S@Dither_S
+諧調数=Steps
+範囲=Range
+縦横比=Aspect Ratio
+透明度の境界をぼかす=Feathering
+αしきい値=Threshold (α)
+補間方法=Interpolation
+線形補間=Linear
+エルミート補間=Hermite
+パターン設定=Pattern Settings
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+その他=Misc
+
+[Tips.ディザ境界ぼかしσ@Dither_S]
+effect.name=Applies border blur using the selected dithering pattern.
+諧調数=Number of steps from 0% to 100%.
+縦横比=Positive: horizontally long blur / Negative: vertically long blur.
+ドットサイズ=Pattern magnification
+X=Pattern offset
+Y=Pattern offset
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
+
+[ディザ斜めワイプσ@Dither_S]
+ディザ斜めワイプσ@Dither_S=Dither Wipe (Angle) S@Dither_S
+進捗=Progress
+反転=Invert
+諧調数=Steps
+斜めクリッピング設定=Clipping (Angle) Settings
+角度=Angle
+ぼかし=Blur
+補間方法=Interpolation
+線形補間=Linear
+エルミート補間=Hermite
+パターン設定=Pattern Settings
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+その他=Misc
+
+[Tips.ディザ斜めワイプσ@Dither_S]
+effect.name=Transition variant of "Dither Clipping (Angle)".
+進捗=Controls the 0-100% transition over time with easing.
+諧調数=Number of steps from 0% to 100%.
+ドットサイズ=Pattern magnification
+X=Pattern offset
+Y=Pattern offset
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
+
+[ディザシーンチェンジσ@Dither_S]
+ディザシーンチェンジσ@Dither_S=Dither Transition S@Dither_S
+進捗=Progress
+反転=Invert
+諧調数=Steps
+ワイプ画像=Wipe Image
+縦横比固定=Fixed Aspect Ratio
+ぼかし幅=Blur Range
+補間方法=Interpolation
+線形補間=Linear
+エルミート補間=Hermite
+パターン設定=Pattern Settings
+パターン=Pattern
+ディザ強さ=Dither Intensity
+ドットサイズ=Dot Size
+回転=Rotate
+ノイズシード=Noise Seed
+その他=Misc
+
+[Tips.ディザシーンチェンジσ@Dither_S]
+effect.name=Applies the selected dithering pattern to a transition based on an image.
+進捗=Controls the 0-100% transition over time with easing.
+諧調数=Number of steps from 0% to 100%.
+ワイプ画像=Select an image from the "Transition" folder.\nThe next scene appears first in darker areas of the image.
+ドットサイズ=Pattern magnification
+X=Pattern offset
+Y=Pattern offset
+回転=Pattern rotation angle
+ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
