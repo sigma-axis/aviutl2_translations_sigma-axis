@@ -74,7 +74,7 @@
 effect.name=Crops the image to the area enclosed by the path.
 曲線精度=Maximum sampling interval for polyline approximation, in pixels
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 アンカー切り替え=Switches anchors between for path editing and for moving.
 snap::グリッド=Snaps to grid. Takes effect to points other than control points.
 snap::隣との角度=Snaps by the angle from the previous point. Takes effect to points other than control points.
@@ -165,7 +165,7 @@ effect.name=Masks out the image along the line traced by the path.
 破線パターン=Write lengths of solid and blank segments alternately, in pixels
 破線周期補正=Effective only when "Loop" is turned on. Adjusts so the dash pattern completes an integer number of repeats per loop
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 アンカー切り替え=Switches anchors between for path editing and for moving.
 snap::グリッド=Snaps to grid. Takes effect to points other than control points.
 snap::隣との角度=Snaps by the angle from the previous point. Takes effect to points other than control points.
@@ -242,7 +242,7 @@ effect.name=Applies subsequent filter effects or directly written scripts only t
 曲線精度=Maximum sampling interval for polyline approximation, in pixels
 追加のフィルタ効果=The range of "Subsequent Filters" can be delimited by "Addional Filters Until This."
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 アンカー切り替え=Switches anchors between for path editing and for moving.
 snap::グリッド=Snaps to grid. Takes effect to points other than control points.
 snap::隣との角度=Snaps by the angle from the previous point. Takes effect to points other than control points.
@@ -401,7 +401,7 @@ effect.name=Draw paths along the boundary of the area selected by anchors.
 終了位置=End point of the line drawing range, in % of total path length
 破線パターン=Write lengths of solid and blank segments alternately, in pixels
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 ランダム周期=Period along the path direction of random variation, in pixels
 ランダム振幅=Magnitude of random variation, in pixels
 ランダムシード=If positive, the same seed yields different randomness for different objects.\nIf negative, the same seed yields identical randomness across objects.
@@ -503,9 +503,9 @@ effect.name=Draws a line along the path and fills the area inside.
 ランダム固定端=Excludes the path start and end from random variation.
 ランダムシード=If positive, the same seed yields different randomness for different objects.\nIf negative, the same seed yields identical randomness across objects.
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 fill::ディザリング=Applies dithering within the edge blur range.
-fill::dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+fill::dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 snap::グリッド=Snaps to grid. Takes effect to points other than control points.
 snap::隣との角度=Snaps by the angle from the previous point. Takes effect to points other than control points.
 snap::制御点の角度=Snaps by the angle of the control point. Takes effect only to control points.
@@ -575,7 +575,7 @@ effect.name=Draws typical kinds of lines or curves, such as wavy lines and zigza
 ランダム固定端=Excludes the path start and end from random variation.
 ランダムシード=If positive, the same seed yields different randomness for different objects.\nIf negative, the same seed yields identical randomness across objects.
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 
 [スパイラルσ@Path_S]
 スパイラルσ@Path_S=Spiral S@Path_S
@@ -635,7 +635,7 @@ effect.name=Draws lines in a spiral shape.
 ランダム固定端=Excludes the path start and end from random variation.
 ランダムシード=If positive, the same seed yields different randomness for different objects.\nIf negative, the same seed yields identical randomness across objects.
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 
 [アローσ@Path_S]
 アローσ@Path_S=Arrow S@Path_S
@@ -726,7 +726,7 @@ alt::矢じり幅=Scaling rate of arrowhead width (percentage)
 ランダム固定端=Excludes the path start and end from random variation.
 ランダムシード=If positive, the same seed yields different randomness for different objects.\nIf negative, the same seed yields identical randomness across objects.
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 snap::グリッド=Snaps to grid. Takes effect to points other than control points.
 snap::隣との角度=Snaps by the angle from the previous point. Takes effect to points other than control points.
 snap::制御点の角度=Snaps by the angle of the control point. Takes effect only to control points.
@@ -802,9 +802,9 @@ effect.name=Draws a rectangle with rounded corners.
 ランダム振幅=Magnitude of random variation, in pixels
 ランダムシード=If positive, the same seed yields different randomness for different objects.\nIf negative, the same seed yields identical randomness across objects.
 ディザリング=Applies dithering within the edge blur range.
-dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 fill::ディザリング=Applies dithering within the edge blur range.
-fill::dither::ノイズシード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+fill::dither::ノイズシード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 
 ;===============================
 ; Labels

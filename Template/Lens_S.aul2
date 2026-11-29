@@ -43,7 +43,7 @@ effect.name=Makes transparent parts of objects appear with a frosted glass effec
 着色=Apply color to the acrylic part.
 着色輝度=Rate of tint luminance take effects
 着色彩度=Rate of tint chroma take effects
-noise::シード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+noise::シード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 背景色=Specify when the background has transparent pixels.\nHides the unprocessed background, which is undesired to be exposed.
 
 [レンズσ@Lens_S]
@@ -113,6 +113,6 @@ effect.name=Generates a curved surface from the color and shape of the object, b
 平滑化=Increase if the shape is jagged.
 色収差=Negative values will reverse the order of colors.
 光角度=0 is from up, positive go clockwise.
-noise::シード=Non-negative values generate different random for different objects even with the same seed.\nNegative values generate the same random for the same object with the same seed.
+noise::シード=Non-negative seeds generate different random values for different objects.\nNegative seeds generate the same random values across objects.
 背景色=Specify when the background has transparent pixels.\nHides the unprocessed background, which is undesired to be exposed.
 色収差順序=RGB is the correct order in the real world.
