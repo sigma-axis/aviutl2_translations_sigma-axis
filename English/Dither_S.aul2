@@ -1,10 +1,9 @@
 ;===============================================================
 ; Target: Dither_S (https://github.com/sigma-axis/aviutl2_script_Dither_S)
 ; Target Version: v1.00
-; Language: <Language Name>
+; Language: English
 ; Translator(s):
-;   <Name1>
-;   <Name2> (<Optional URL>)
+;   sigma-axis (https://github.com/sigma-axis)
 
 [ディザ減色σ@Dither_S]
 ディザ減色σ@Dither_S=Dither Color Reduction S@Dither_S
