@@ -1,6 +1,6 @@
 ;===============================================================
 ; Target: Path_S (https://github.com/sigma-axis/aviutl2_script_Path_S)
-; Target Version: v2.50
+; Target Version: v2.60
 ; Language: <Language Name>
 ; Translator(s):
 ;   <Name1>
@@ -358,12 +358,13 @@ snap::隣の制御点=Snaps to match the angle and length of the adjacent contro
 ぼかし幅=Edge Blur
 ディザリング=Dithering
 なし=None
-ノイズシード=Noise Seed
 ディザ強さ=Dither Intensity
 ドットサイズ=Dot Size
 移動X=Offset X
 移動Y=Offset Y
 回転=Rotate
+ノイズシード=Noise Seed
+反転=Invert
 ランダム変化=Random Deformation
 ランダム周期=Random Period
 ランダム振幅=Random Offset
@@ -456,12 +457,13 @@ effect.name=Limites the range of "Subsequent Filters".
 ぼかし幅=Edge Blur
 ディザリング=Dithering
 なし=None
-ノイズシード=Noise Seed
 ディザ強さ=Dither Intensity
 ドットサイズ=Dot Size
 移動X=Offset X
 移動Y=Offset Y
 回転=Rotate
+ノイズシード=Noise Seed
+反転=Invert
 塗り境界設定=Fill Boundary Settings
 塗り設定=Fill Settings
 塗り追加幅=Fill Inflation
@@ -552,12 +554,13 @@ snap::隣の制御点=Snaps to match the angle and length of the adjacent contro
 ぼかし幅=Edge Blur
 ディザリング=Dithering
 なし=None
-ノイズシード=Noise Seed
 ディザ強さ=Dither Intensity
 ドットサイズ=Dot Size
 移動X=Offset X
 移動Y=Offset Y
 回転=Rotate
+ノイズシード=Noise Seed
+反転=Invert
 ランダム変化=Random Deformation
 ランダム周期=Random Period
 ランダム振幅=Random Offset
@@ -673,12 +676,13 @@ dither::ノイズシード=Non-negative seeds generate different random values f
 ライン境界設定=Line Boundary Settings
 ぼかし幅=Edge Blur
 ディザリング=Dithering
-ノイズシード=Noise Seed
 ディザ強さ=Dither Intensity
 ドットサイズ=Dot Size
 移動X=Offset X
 移動Y=Offset Y
 回転=Rotate
+ノイズシード=Noise Seed
+反転=Invert
 矢じり設定=Arrowhead Settings
 矢じり配置=Head Arrangement
 なし=None
@@ -773,12 +777,13 @@ snap::隣の制御点=Snaps to match the angle and length of the adjacent contro
 ぼかし幅=Edge Blur
 ディザリング=Dithering
 なし=None
-ノイズシード=Noise Seed
 ディザ強さ=Dither Intensity
 ドットサイズ=Dot Size
 移動X=Offset X
 移動Y=Offset Y
 回転=Rotate
+ノイズシード=Noise Seed
+反転=Invert
 塗り境界設定=Fill Boundary Settings
 塗り設定=Fill Settings
 塗り追加幅=Fill Inflation
