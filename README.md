@@ -62,6 +62,12 @@ Currently this repository contains files for the following languages. Note that 
 
 ##  Update History
 
+- **r62** (2026-12-01)
+
+  - \[English\] Updated translation for [Dither_S](https://github.com/sigma-axis/aviutl2_script_Dither_S) to follow up v1.10.
+
+  - \[English\] Updated translation for [Path_S](https://github.com/sigma-axis/aviutl2_script_Path_S) to follow up v2.60.
+
 - **r61** (2026-11-30)
 
   - \[English\] Added support for the script [Dither_S](https://github.com/sigma-axis/aviutl2_script_Dither_S).
