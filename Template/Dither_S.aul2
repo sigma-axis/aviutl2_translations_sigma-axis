@@ -1,6 +1,6 @@
 ;===============================================================
 ; Target: Dither_S (https://github.com/sigma-axis/aviutl2_script_Dither_S)
-; Target Version: v1.00
+; Target Version: v1.10
 ; Language: <Language Name>
 ; Translator(s):
 ;   <Name1>
@@ -17,6 +17,7 @@
 ドットサイズ=Dot Size
 回転=Rotate
 ノイズシード=Noise Seed
+反転=Invert
 成分1個別設定=Separate Settings 1
 成分2個別設定=Separate Settings 2
 成分3個別設定=Separate Settings 3
@@ -53,6 +54,7 @@ comp3::回転=Pattern rotation angle
 ドットサイズ=Dot Size
 回転=Rotate
 ノイズシード=Noise Seed
+反転=Invert
 その他=Misc
 
 [Tips.透明度ディザσ@Dither_S]
@@ -77,6 +79,7 @@ Y=Offset of the pattern
 ドットサイズ=Dot Size
 回転=Rotate
 ノイズシード=Noise Seed
+反転=Invert
 その他=Misc
 
 [Tips.ディザポリトーンσ@Dither_S]
@@ -98,6 +101,7 @@ Y=Pattern offset
 ドットサイズ=Dot Size
 回転=Rotate
 ノイズシード=Noise Seed
+反転=Invert
 その他=Misc
 
 [Tips.ディザマスクσ@Dither_S]
@@ -137,6 +141,7 @@ Y=Pattern offset
 ドットサイズ=Dot Size
 回転=Rotate
 ノイズシード=Noise Seed
+反転=Invert
 その他=Misc
 
 [Tips.ディザ斜めクリッピングσ@Dither_S]
@@ -164,6 +169,7 @@ Y=Pattern offset
 ドットサイズ=Dot Size
 回転=Rotate
 ノイズシード=Noise Seed
+反転=Invert
 その他=Misc
 
 [Tips.ディザ境界ぼかしσ@Dither_S]
