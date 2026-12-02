@@ -1,8 +1,8 @@
 # AviUtl ExEdit2 Language Files for Scripts and Filters by sigma-axis
 
-This repository contains language translation files for AviUtl ExEdit2, which enable names, parameters and commands of the scripts and plugins I have published on GitHub to be displayed in other languages than Japanese.
+This repository contains language translation files for AviUtl ExEdit2, which display the names, parameters, and commands of my scripts and plugins in languages other than Japanese.
 
-They take effects only to the scripts and plugins I wrote, so it is unlikely to conflict with translations from other language files.
+Their effects are limited to scripts and plugins that I have created, so they are unlikely to conflict with translations from other language files.
 
 私が GitHub で公開している AviUtl ExEdit2 用のスクリプトやプラグインの名前やパラメタ，コマンドを，日本語以外の言語で表示する言語ファイルのリポジトリです．
 
@@ -17,9 +17,9 @@ Currently this repository contains files for the following languages. Note that 
 - English
 - 简体中文
 
-***If the language you speak is not available or lacking translations, your [contribution](https://github.com/sigma-axis/aviutl2_translations_sigma-axis/blob/main/CONTRIBUTING.md) is always welcome!***
+***If the language you speak is unavailable or lacks translations, [contributions](https://github.com/sigma-axis/aviutl2_translations_sigma-axis/blob/main/CONTRIBUTING.md) are always welcome!***
 
-## Supported Scripts and Plugins
+##  Supported Scripts and Plugins
 
 1.  [AutoClipping_S](https://github.com/sigma-axis/aviutl2_script_AutoClipping_S)
 1.  [Basic_S](https://github.com/sigma-axis/aviutl2_script_Basic_S)
@@ -50,15 +50,21 @@ Currently this repository contains files for the following languages. Note that 
 
   http://spring-fragrance.mints.ne.jp/aviutl
 
-  - Confirmed to work on: `2.1.20`
+  - Confirmed working with: `2.1.20`
 
 ##  Installation
 
 1.  [Download](https://github.com/sigma-axis/aviutl2_translations_sigma-axis/releases) the `.au2pkg.zip` file.
 
-1.  Then drag and drop the file to the preview window of AviUtl2. AviUtl2 will automatically restart.
+1.  Drag and drop the file into the preview window of AviUtl2. AviUtl2 will restart automatically.
 
-1.  Select the language in the language setting menu.
+1.  Select the language from the language settings menu.
+
+##  Upcoming Update
+
+- **r63** (2026-??-??)
+
+  - \[English\] Updated translation for [Resize_S](https://github.com/sigma-axis/aviutl2_script_Resize_S) to match v1.40.
 
 ##  Update History
 
@@ -381,7 +387,7 @@ Currently this repository contains files for the following languages. Note that 
 
 ##  License
 
-This program is licensed under BSD 2-Clause License.
+This program is licensed under the BSD 2-Clause License.
 
 ---
 
