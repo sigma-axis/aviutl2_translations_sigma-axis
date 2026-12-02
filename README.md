@@ -60,13 +60,11 @@ Currently this repository contains files for the following languages. Note that 
 
 1.  Select the language from the language settings menu.
 
-##  Upcoming Update
+##  Update History
 
-- **r63** (2026-??-??)
+- **r63** (2026-12-02)
 
   - \[English\] Updated translation for [Resize_S](https://github.com/sigma-axis/aviutl2_script_Resize_S) to match v1.40.
-
-##  Update History
 
 - **r62** (2026-12-01)
 
