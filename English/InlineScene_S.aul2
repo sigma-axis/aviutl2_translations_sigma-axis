@@ -1,9 +1,12 @@
 ;===============================================================
 ; Target: InlineScene_S (https://github.com/sigma-axis/aviutl2_InlineScene_S)
-; Target Version: v1.10
+; Target Version: v1.20
 ; Language: English
 ; Translator(s):
 ;   sigma-axis (https://github.com/sigma-axis)
+
+[InlineScene_S]
+InlineScene_Sで囲う=Surround with InlineScene_S
 
 [Plugin.InlineScene_S.Message]
 指定された名前のキャッシュが見つかりません！=The cache of the given name was not found!

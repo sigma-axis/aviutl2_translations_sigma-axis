@@ -50,7 +50,7 @@ Currently this repository contains files for the following languages. Note that 
 
   http://spring-fragrance.mints.ne.jp/aviutl
 
-  - Confirmed working with: `2.1.20`
+  - Confirmed working with: `2.1.22`
 
 ##  Installation
 
@@ -61,6 +61,10 @@ Currently this repository contains files for the following languages. Note that 
 1.  Select the language from the language settings menu.
 
 ##  Update History
+
+- **r64** (2026-12-17)
+
+  - \[English\] Updated translation for [InlineScene_S](https://github.com/sigma-axis/aviutl2_InlineScene_S) to match v1.20.
 
 - **r63** (2026-12-02)
 
