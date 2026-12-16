@@ -10,13 +10,13 @@
 InlineScene_Sで囲う=Surround with InlineScene_S
 
 [Plugin.InlineScene_S.Message]
-指定された名前のキャッシュが見つかりません！=The cache of the given name was not found!
-指定された名前のキャッシュは削除されています．キャッシュサイズが上限に達した可能性があります．\n設定ファイル "system.conf" 内の "TemporaryImageCacheSize" を増やしてみてください．=The cache of the given name was deleted, probably due to the cap of the total cache size.\nTry increasing "TemporaryImageCacheSize" in the setting file "system.conf".
-指定された名前のキャッシュは削除されています．キャッシュサイズが上限に達しました．\n設定 → プラグイン設定 → InlineScene_S から "キャッシュの総ドット数" を増やしてみてください．=The cache of the given name was deleted, due to the cap of the total cache size.\nVisit "Settings → Plugin Settings → InlineScene_S" and try increasing "Maximum total pixels of cache".
-復元用のフレームバッファのキャッシュに予期せぬ変更が加えられていました！=The cache for restoring the framebuffer was unexpectedly modified!
-Inline Scene が開始していない状態で終了しようとしました！=Tried to close an Inline Scene before any of them opened!
+指定された名前のキャッシュが見つかりません！=The cache with the specified name was not found!
+指定された名前のキャッシュは削除されています．キャッシュサイズが上限に達した可能性があります．\n設定ファイル "system.conf" 内の "TemporaryImageCacheSize" を増やしてみてください．=The cache with the specified name has been deleted, possibly because the total cache size limit was reached.\nTry increasing "TemporaryImageCacheSize" in the settings file "system.conf".
+指定された名前のキャッシュは削除されています．キャッシュサイズが上限に達しました．\n設定 → プラグイン設定 → InlineScene_S から "キャッシュの総ドット数" を増やしてみてください．=The cache with the specified name has been deleted because the total cache size limit was reached.\nGo to "Settings → Plugin Settings → InlineScene_S" and try increasing "Maximum total cached pixels".
+復元用のフレームバッファのキャッシュに予期せぬ変更が加えられていました！=The framebuffer cache used for restoration was unexpectedly modified!
+Inline Scene が開始していない状態で終了しようとしました！=Tried to close an Inline Scene when none was open!
 Inline Scene が正しく閉じられませんでした！=Some Inline Scenes were not closed properly!
-Inline Scene の開始終了は，個別オブジェクトには適用しないでください！=Do not open or close Inline Scenes within individual objects!
+Inline Scene の開始終了は，個別オブジェクトには適用しないでください！=Do not open or close Inline Scenes on individual objects!
 Inline Scene の開始終了は，カメラ制御下には配置しないでください！=Do not open or close Inline Scenes under camera controls!
 Inline Scene の開始終了は，"クリッピングオブジェクト" や "上のオブジェクトでクリッピング" を適用したり，その影響下に配置しないでください！=Do not open or close Inline Scenes with "Clipping Objects" or "Clip with the object above" applied, and/or under the effect of those objects!
 
@@ -27,29 +27,31 @@ Inline Scene の開始終了は，"クリッピングオブジェクト" や "�
 
 キャッシュ名=Cache name
 場所=Position
-検出箇所=Detected
+検出箇所=Detected at
 画像=Video
 音声=Audio
 
 [Plugin.InlineScene_S.Settings]
 InlineScene_S の設定=InlineScene_S Settings
-長期キャッシュの保持期間 (分)=Long-term cache expiration duration (minutes)
+長期キャッシュの保持期間 (分)=Long-term cache lifetime (minutes)
 長期キャッシュの保存先=Long-term cache storage location
 GPU メモリ=GPU Memory
 CPU メモリ=CPU Memory
 長期キャッシュの総ドット数=Maximum total pixels of long-term cache
+以下の設定項目は AviUtl2 の再起動後に反映=The settings below take effect after restarting AviUtl2.
+タイムラインの右クリックメニューに登録=Register to the context menu on the timeline.
 
 [InlineScene_Sここから]
 InlineScene_Sここから=InlineScene_S Begin
 
 [Tips.InlineScene_Sここから]
-effect.name=Layers below this point will behave as if they were in a separate scene.\nSpecify the end of the scene with "InlineScene_S End". Nesting is also possible.
+effect.name=Layers below this point will behave as if they were in a separate scene.\nSpecify the end of the scene with "InlineScene_S End". Nested scenes are also supported.
 
 [InlineScene_Sこのオブジェクトから]
 InlineScene_Sこのオブジェクトから=InlineScene_S Begin from this Object
 
 [Tips.InlineScene_Sこのオブジェクトから]
-effect.name=Layers starting from this object and below will behave as if they were in a separate scene.\nSpecify the end of the scene with "InlineScene_S End". Nesting is also possible.
+effect.name=This object and the layers below it will behave as if they were in a separate scene.\nSpecify the end of the scene with "InlineScene_S End". Nested scenes are also supported.
 
 [InlineScene_Sここまで]
 InlineScene_Sここまで=InlineScene_S End
@@ -69,8 +71,8 @@ InlineScene_Sここまで=InlineScene_S End
 追加余白=Additional Padding
 
 [Tips.InlineScene_Sここまで]
-effect.name=Specifies the end of the Inline Scene.\nInline Scene can be saved and used via "InlineScene_S Load from Cache", or displayed directly on this object.
-モード="Temporary Cache" is only valid per scene and is discarded every time the frame is rendered.\n"Long-term Cache" is effective for all scenes and can also be used in other frames.\nThere is no difference between the two for audio.
+effect.name=Specifies the end of the Inline Scene.\nInline Scene can be saved and loaded via "InlineScene_S Load from Cache", or displayed directly on this object.
+モード="Temporary Cache" is available only within the current scene and is discarded each time a frame is rendered.\n"Long-term Cache" can be shared across scenes and used across frames.\nThe two modes behave identically for audio.
 保存名=The name to use for "InlineScene_S Load from Cache".\nIf it is an image in "Temporary Cache", it can also be accessed from the script via obj.copybuffer(_, "cache:<Cache Name>").
 pad::上=Adds padding when positive, clips when negative.
 pad::下=Adds padding when positive, clips when negative.
@@ -94,8 +96,8 @@ InlineScene_S次へ=InlineScene_S Next
 追加余白=Additional Padding
 
 [Tips.InlineScene_S次へ]
-effect.name=Specifies the end of the Inline Scene and saves it, then starts a new Inline Scene.\nThe saved Inline Scene can be used via "InlineScene_S Load from Cache".
-モード="Temporary Cache" is only valid per scene and is discarded every time the frame is rendered.\n"Long-term Cache" is effective for all scenes and can also be used in other frames.\nThere is no difference between the two for audio.
+effect.name=Specifies the end of the Inline Scene and saves it, then starts a new Inline Scene.\nThe saved Inline Scene can be loaded via "InlineScene_S Load from Cache".
+モード="Temporary Cache" is available only within the current scene and is discarded each time a frame is rendered.\n"Long-term Cache" can be shared across scenes and used across frames.\nThe two modes behave identically for audio.
 保存名=The name to use for "InlineScene_S Load from Cache".\nIf it is an image in "Temporary Cache", it can also be accessed from the script via obj.copybuffer(_, "cache:<Cache Name>").
 pad::上=Adds padding when positive, clips when negative.
 pad::下=Adds padding when positive, clips when negative.
@@ -119,8 +121,8 @@ InlineScene_Sこのオブジェクトで次へ=InlineScene_S Next from this Obje
 追加余白=Additional Padding
 
 [Tips.InlineScene_Sこのオブジェクトで次へ]
-effect.name=Specifies the end of the Inline Scene and saves it, then starts a new Inline Scene from this object.\nThe saved Inline Scene can be used via "InlineScene_S Load from Cache".
-モード="Temporary Cache" is only valid per scene and is discarded every time the frame is rendered.\n"Long-term Cache" is effective for all scenes and can also be used in other frames.\nThere is no difference between the two for audio.
+effect.name=Specifies the end of the Inline Scene and saves it, then starts a new Inline Scene from this object.\nThe saved Inline Scene can be loaded via "InlineScene_S Load from Cache".
+モード="Temporary Cache" is available only within the current scene and is discarded each time a frame is rendered.\n"Long-term Cache" can be shared across scenes and used across frames.\nThe two modes behave identically for audio.
 保存名=The name to use for "InlineScene_S Load from Cache".\nIf it is an image in "Temporary Cache", it can also be accessed from the script via obj.copybuffer(_, "cache:<Cache Name>").
 pad::上=Adds padding when positive, clips when negative.
 pad::下=Adds padding when positive, clips when negative.
@@ -133,15 +135,15 @@ InlineScene_S読み出し=InlineScene_S Load from Cache
 一時キャッシュ=Temporary Cache
 長期キャッシュ=Long-Term Cache
 保存名=Cache Name
-位置や回転も復元=Restore Position/Scaling/Rotation
+位置や回転も復元=Restore Position/Scale/Rotation
 回転の合成=Composose Rotation
 音量設定も復元=Restore Sound Volume
 
 [Tips.InlineScene_S読み出し]
-effect.name=Loads images or audio saved with "InlineScene_S End", "InlineScene_S Save as Cache" or such.\nPosition, scaling, rotation, and sound volume information can also be restored.
-モード="Temporary Cache" is only valid per scene and is discarded every time the frame is rendered.\n"Long-term Cache" is effective for all scenes and can also be used in other frames.\nThere is no difference between the two for audio.
-保存名=The name specified in such as "InlineScene_S End".\nIf it is an image in "Temporary Cache", it can also be accessed from the script via obj.copybuffer(_, "cache:<Cache Name>").
-回転の合成=Restores the rotation angle so that the rotation is applied in the order of the saved rotation from "InlineScene_S Save as Cache" and the rotation from the output filter.
+effect.name=Loads images or audio saved with "InlineScene_S End", "InlineScene_S Save as Cache", or similar effects.\nPosition, scale, rotation, and sound volume can also be restored.
+モード="Temporary Cache" is available only within the current scene and is discarded each time a frame is rendered.\n"Long-term Cache" can be shared across scenes and used across frames.\nThe two modes behave identically for audio.
+保存名=The name specified in "InlineScene_S End" or a similar effect.\nIf it is an image in "Temporary Cache", it can also be accessed from the script via obj.copybuffer(_, "cache:<Cache Name>").
+回転の合成=Restores the rotation angle so that the saved rotation from "InlineScene_S Save as Cache" is applied before the rotation from the output filter.
 
 [InlineScene_S単品保存]
 InlineScene_S単品保存=InlineScene_S Save as Cache
@@ -152,6 +154,6 @@ InlineScene_S単品保存=InlineScene_S Save as Cache
 表示・再生しない=Suppress Draw/Play
 
 [Tips.InlineScene_S単品保存]
-effect.name=Saves the image or audio of the current object and its position, scaling, rotation, and sound volume information.\nThe saved information can be restored with "InlineScene_S Load from Cache".
-モード="Temporary Cache" is only valid per scene and is discarded every time the frame is rendered.\n"Long-term Cache" is effective for all scenes and can also be used in other frames.\nThere is no difference between the two for audio.
+effect.name=Saves the image or audio of the current object, along with its position, scale, rotation, and sound volume.\nThe saved information can be restored with "InlineScene_S Load from Cache".
+モード="Temporary Cache" is available only within the current scene and is discarded each time a frame is rendered.\n"Long-term Cache" can be shared across scenes and used across frames.\nThe two modes behave identically for audio.
 保存名=The name to use for "InlineScene_S Load from Cache".\nIf it is an image in "Temporary Cache", it can also be accessed from the script via obj.copybuffer(_, "cache:<Cache Name>").

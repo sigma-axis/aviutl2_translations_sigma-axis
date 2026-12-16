@@ -62,6 +62,10 @@ Currently this repository contains files for the following languages. Note that 
 
 ##  Update History
 
+- **r65** (2026-12-17)
+
+  - \[English\] Added missing translation for [InlineScene_S](https://github.com/sigma-axis/aviutl2_InlineScene_S), and updated wordings.
+
 - **r64** (2026-12-17)
 
   - \[English\] Updated translation for [InlineScene_S](https://github.com/sigma-axis/aviutl2_InlineScene_S) to match v1.20.
