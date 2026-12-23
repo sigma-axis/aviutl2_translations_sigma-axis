@@ -252,7 +252,7 @@ snap::隣の制御点=Snaps to match the angle and length of the adjacent contro
 パス部分フィルタσここまで@Path_S=Path Partial Filter S Until This@Path_S
 
 [Tips.パス部分フィルタσここまで@Path_S]
-effect.name=Limites the range of "Subsequent Filters" in "Path Partial Filter S".
+effect.name=Limits the range of "Subsequent Filters" in "Path Partial Filter S".
 
 [パスに沿って配置σ@Path_S]
 パスに沿って配置σ@Path_S=Place Along Path S@Path_S
@@ -411,7 +411,7 @@ dither::ノイズシード=Non-negative seeds generate different random values f
 追加フィルタここまで@Path_S=Addional Filters Until This@Path_S
 
 [Tips.追加フィルタここまで@Path_S]
-effect.name=Limites the range of "Subsequent Filters".
+effect.name=Limits the range of "Subsequent Filters".
 
 ;===============================
 ; Objects (.obj2)
