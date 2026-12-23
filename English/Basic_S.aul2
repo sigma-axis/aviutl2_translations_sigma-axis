@@ -1,6 +1,6 @@
 ;===============================================================
 ; Target: Basic_S (https://github.com/sigma-axis/aviutl2_script_Basic_S)
-; Target Version: v2.90
+; Target Version: v3.00
 ; Language: English
 ; Translator(s):
 ;   sigma-axis (https://github.com/sigma-axis)
@@ -252,6 +252,13 @@ effect.name=Swaps color channels of each pixel. You can also invert each channel
 [Tips.色オーバーフロー修正@Basic_S]
 effect.name=Color correction that clamps color components within 0% to 100% if necessary.
 
+[ガンマ補正切り替え@Basic_S]
+ガンマ補正切り替え@Basic_S=Toggle Gamma Correction@Basic_S
+ガンマ補正解除=Disable Gamma Correction
+
+[Tips.ガンマ補正切り替え@Basic_S]
+effect.name=Converts gamma-corrected RGB to linear RGB, and vice versa.
+
 [回転中心@Basic_S]
 回転中心@Basic_S=Rotation Center@Basic_S
 
@@ -263,6 +270,8 @@ effect.name=Moves the rotation center of the object.
 アンカー範囲=Anchor Space
 平面=Plane
 空間=Space
+平面(画面基準)=Plane (Screen-Based)
+空間(画面基準)=Space (Screen-Based)
 相対指定=Relative
 その他=Misc
 
@@ -597,7 +606,157 @@ effect.name=Border with square corners.
 [Tips.内側シャドウ@Basic_S]
 effect.name=Draws a shadow of the outer boundary to the object itself.
 
+[合成@Basic_S]
+合成@Basic_S=Composition@Basic_S
+種類=Type
+画像ファイル=Image File
+動画ファイル=Video File
+テキスト=Text
+図形=Figure
+別レイヤー=Another Layer
+画像バッファ=Image Buffer
+ファイル=File
+動画ファイル設定=Video File Settings
+再生開始秒=Playback Position (sec)
+再生速度=Playback Speed
+ループ再生=Playback Loop
+フォント設定=Font Settings
+サイズ=Size
+フォント=Font
+文字色=Text Color
+影・縁色=Shadow/Edge Color
+文字装飾=Text Decoration
+標準文字=Standard Text
+影付き文字=Shadowed Text
+影付き文字(薄)=Shadowed Text (Light)
+縁取り文字=Bordered Text
+縁取り文字(細)=Bordered Text (Thin)
+縁取り文字(太)=Bordered Text (Thick)
+縁取り文字(角)=Bordered Text (Corner)
+太字=Bold
+斜体=Italic
+書式設定=Format Settings
+字間=Character Spacing
+行間=Line Spacing
+表示速度=Display Speed
+文字揃え=Text Alignment
+左寄せ[上]=Left Align [Top]
+中央揃え[上]=Center Align [Top]
+右寄せ[上]=Right Align [Top]
+左寄せ[中]=Left Align [Center]
+中央揃え[中]=Center Align [Center]
+右寄せ[中]=Right Align [Center]
+左寄せ[下]=Left Align [Bottom]
+中央揃え[下]=Center Align [Bottom]
+右寄せ[下]=Right Align [Bottom]
+縦書 上寄[右]=Vertical Top [Right]
+縦書 中央[右]=Vertical Center [Right]
+縦書 下寄[右]=Vertical Bottom [Right]
+縦書 上寄[中]=Vertical Top [Center]
+縦書 中央[中]=Vertical Center [Center]
+縦書 下寄[中]=Vertical Bottom [Center]
+縦書 上寄[左]=Vertical Top [Left]
+縦書 中央[左]=Vertical Center [Left]
+縦書 下寄[左]=Vertical Bottom [Left]
+図形設定=Figure Settings
+図形の種類=Figure
+縦横比=Aspect Ratio
+ライン幅=Line Width
+色=Color
+角を丸くする=Round Corners
+レイヤー位置=Layer Position
+絶対指定=Absolute Index
+相対指定=Relative Index
+番号=Layer Index
+復元項目=Restored Props
+フィルタ効果=Apply Filters
+位置の復元=Restore Position
+回転拡大の復元=Restore Rotation Zoom
+透明度の復元=Restore Transparency
+バッファ設定=Buffer Settings
+バッファの種類=Buffer Type
+このオブジェクト=This Object
+フレームバッファ=Frame Buffer
+仮想バッファ=Temporal Buffer
+一時キャッシュ=Temporary Cache
+長期キャッシュ=Long-Term Cache
+回転中心を維持=Keep Rotation Center
+アルファチャンネルを維持=Keep Alpha Channel
+フレームバッファをクリア=Clear Frame Buffer
+キャッシュ名=Cache Name
+位置や回転を復元=Restore Position/Scale/Rotation
+「長期キャッシュ」や「位置や回転を復元」には InlineScene_S が必要です．="Long-Term Cache" and "Restore Position/Scale/Rotation" require InlineScene_S.
+描画=Drawing
+アンカー基準=Origin of Anchors
+回転中心=Rotation Center
+左上=Top Left
+上=Top
+右上=Top Right
+左=Left
+中央=Center
+右=Right
+左下=Bottom Left
+下=Bottom
+右下=Bottom Right
+拡大率=Zoom
+回転=Rotate
+透明度=Transparency
+サイズ固定=Fixed Size
+配置=Placement
+補間なし=No Interpolation
+画像ループ=Image Loop
+なし=None
+横=Horizontally
+縦=Vertically
+縦横=Both
+合成=Composition
+モード=Mode
+前方から合成=Composite from the Front
+前方から合成(クリッピング)=Composite from the Front (Clip)
+後方から合成=Composite from the Back
+後方から合成(クリッピング)=Composite from the Back (Clip)
+アルファ値を乗算=Multiply with Alpha
+色情報を上書き=Override Color
+輝度をアルファ値として上書き=Override Luminance as Alpha
+輝度をアルファ値として乗算=Multiply Luminance with Alpha
+合成モード=Blend Mode
+通常=Normal
+加算=Add
+減算=Subtract
+乗算=Multiply
+スクリーン=Screen
+オーバーレイ=Overlay
+比較(明)=Lighter
+比較(暗)=Darker
+輝度=Luminance
+色差=Chrominance
+陰影=Shading
+明暗=Light Dark
+差分=Difference
+追加効果=Additional Filters
+追加のフィルタ効果=Additional Filter Effects
+後続フィルタ=Subsequent Filters
+スクリプト実行=Run Script
+追加スクリプト=Script
+その他=Misc
+
+[Tips.合成@Basic_S]
+effect.name=Combines images, videos, figures, text, and more with the object.
+video::再生速度=The playback position is calculated using the simple formula: elapsed time × playback speed.\nSo changing the playback speed during playback may cause jumps.
+fig::図形の種類=Click the button to select an SVG file as well.
+fig::縦横比=Positive: vertically long / Negative: horizontally long
+buff::キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
+追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.\nThe range of "Subsequent Filters" can be delimited with "Addional Filters Until This".\n"Subsequent Filters" has no effect for filter objects.
+追加スクリプト=The following variables are also available in the script:\nX, Y, zoom, rotate, alpha, src_w, src_h
+
+[追加フィルタここまで@Basic_S]
+追加フィルタここまで@Basic_S=Addional Filters Until This@Basic_S
+
+[Tips.追加フィルタここまで@Basic_S]
+effect.name=Limits the range of "Subsequent Filters".
+
 [画像ファイル合成@Basic_S]
+このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 画像ファイル合成@Basic_S=Image File Composition@Basic_S
 画像ファイル=Image File
 描画=Drawing
@@ -648,6 +807,7 @@ effect.name=Combines the current object with an image file in various ways. Vide
 追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.
 
 [動画ファイル合成@Basic_S]
+このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 動画ファイル合成@Basic_S=Video File Composition@Basic_S
 動画ファイル=Video File
 再生設定=Playback Settings
@@ -703,6 +863,7 @@ effect.name=Combines the current object with a video file in various ways. Image
 追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.
 
 [テキスト合成@Basic_S]
+このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 テキスト合成@Basic_S=Text Composition@Basic_S
 テキスト=Text
 フォント設定=Font Settings
@@ -791,6 +952,7 @@ effect.name=Combines the current object with text in various ways, such as overl
 追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.
 
 [図形合成@Basic_S]
+このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 図形合成@Basic_S=Figure Composition@Basic_S
 図形の種類=Figure Type
 サイズ=Size
@@ -848,10 +1010,11 @@ effect.name=Combines the current object with figures or SVG files in various way
 追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.
 
 [画像バッファ合成@Basic_S]
+このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 画像バッファ合成@Basic_S=Image Buffer Composition@Basic_S
 バッファ=Buffer
 仮想バッファ=Temporal Buffer
-一時キャッシュ=Temporal Cache
+一時キャッシュ=Temporary Cache
 フレームバッファ=Frame Buffer
 このオブジェクト=This Object
 キャッシュ名=Cache Name
@@ -899,8 +1062,8 @@ effect.name=Combines the current object with figures or SVG files in various way
 その他=Misc
 
 [Tips.画像バッファ合成@Basic_S]
-effect.name=Combines the current object with internal buffers such as current object, "Temporal Buffer" or "Temporal Cache" in various ways.
-キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporal Cache".
+effect.name=Combines the current object with internal buffers such as current object, "Temporal Buffer" or "Temporary Cache" in various ways.
+キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
 追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.
 
 [別レイヤー同期@Basic_S]
@@ -935,7 +1098,7 @@ effect.name=The current object synchronizes its position, rotation, zoom, and tr
 コピー元=Source
 コピー先=Destination
 仮想バッファ=Temporal Buffer
-一時キャッシュ=Temporal Cache
+一時キャッシュ=Temporary Cache
 フレームバッファ=Frame Buffer
 このオブジェクト=This Object
 キャッシュ名=Cache Name
@@ -943,16 +1106,16 @@ effect.name=The current object synchronizes its position, rotation, zoom, and tr
 その他=Misc
 
 [Tips.バッファをコピー@Basic_S]
-effect.name=Performs a copy operation between internal buffers, such as the current object, "Temporal Buffer", or "Temporal Cache".
-src::キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporal Cache".
+effect.name=Performs a copy operation between internal buffers, such as the current object, "Temporal Buffer", or "Temporary Cache".
+src::キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
 コピー先=When copying to the frame buffer, the source must match the scene size.
-dst::キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporal Cache".
+dst::キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
 
 [バッファをクリア@Basic_S]
 バッファをクリア@Basic_S=Clear Buffers@Basic_S
 バッファ=Buffer
 仮想バッファ=Temporal Buffer
-一時キャッシュ=Temporal Cache
+一時キャッシュ=Temporary Cache
 フレームバッファ=Frame Buffer
 このオブジェクト=This Object
 キャッシュ名=Cache Name
@@ -960,8 +1123,8 @@ dst::キャッシュ名=The part "---" of the cache name "cache:---". Valid only
 その他=Misc
 
 [Tips.バッファをクリア@Basic_S]
-effect.name=Clears internal buffers such as the current object or "Temporal Buffer" or "Temporal Cache", and replaced with fully transparent pixels or a single color.
-キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporal Cache".
+effect.name=Clears internal buffers such as the current object or "Temporal Buffer" or "Temporary Cache", and replaced with fully transparent pixels or a single color.
+キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
 
 ;===============================
 ; Objects (.obj2)
@@ -1096,15 +1259,15 @@ effect.name=Loads the same image as another layer. Some information such as coor
 バッファ読み込み@Basic_S=Load Buffer@Basic_S
 バッファ=Buffer
 仮想バッファ=Temporal Buffer
-一時キャッシュ=Temporal Cache
+一時キャッシュ=Temporary Cache
 フレームバッファ=Frame Buffer
 直前オブジェクト=Above Object
 キャッシュ名=Cache Name
 その他=Misc
 
 [Tips.バッファ読み込み@Basic_S]
-effect.name=Loads a specified buffer, such as "Temporal Buffer", which is used for "Temporal Buffer Output" or temporary drawing target for various scripts, or "Temporal Cache" which is used for temporary storage.
-キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporal Cache".
+effect.name=Loads a specified buffer, such as "Temporal Buffer", which is used for "Temporal Buffer Output" or temporary drawing target for various scripts, or "Temporary Cache" which is used for temporary storage.
+キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
 
 ;===============================
 ; Easings (.tra2)
@@ -1183,6 +1346,27 @@ BPMグリッド(小節線)=BPM Grid (Measure)
 終点近くのグリッド(BPMグリッド)=Nearest Grid at End (BPM Grid)
 デューティ比%=Duty Cycle (%)
 
+[時間制御コマ落ち反復@Basic_S]
+時間制御コマ落ち反復@Basic_S=Repeat Discrete Time Control@Basic_S
+周期の単位=Unit of Period
+秒=Second
+フレーム=Frame
+回数=Count
+BPMグリッド(拍数線)=BPM Grid (Beat)
+BPMグリッド(小節線)=BPM Grid (Measure)
+周期=Period
+周期(倍率)=Period (Multiplier)
+周期(分母)=Period (Denominator)
+周期ずれ%=Initial Phase (%)
+周期の起点=Origin of Period
+始点=Start Point
+終点=End Point
+始点近くのグリッド(BPMグリッド)=Nearest Grid at Start (BPM Grid)
+終点近くのグリッド(BPMグリッド)=Nearest Grid at End (BPM Grid)
+サンプル位置%=Sample Position (%)
+中心位置%=Center Position (%)
+デューティ比%=Duty Cycle (%)
+
 [コマ落ち反復(秒)@Basic_S]
 コマ落ち反復(秒)@Basic_S=Repeat Discrete (Second)@Basic_S
 周期(秒)=Period (Second)
@@ -1238,6 +1422,27 @@ BPMグリッド(小節線)=BPM Grid (Measure)
 終点=End Point
 始点近くのグリッド(BPMグリッド)=Nearest Grid at Start (BPM Grid)
 終点近くのグリッド(BPMグリッド)=Nearest Grid at End (BPM Grid)
+乱数シード=Random Seed
+
+[時間制御コマ落ちランダム@Basic_S]
+時間制御コマ落ちランダム@Basic_S=Random Discrete Time Control@Basic_S
+周期の単位=Unit of Period
+秒=Second
+フレーム=Frame
+回数=Count
+BPMグリッド(拍数線)=BPM Grid (Beat)
+BPMグリッド(小節線)=BPM Grid (Measure)
+周期=Period
+周期(倍率)=Period (Multiplier)
+周期(分母)=Period (Denominator)
+周期ずれ%=Initial Phase (%)
+周期の起点=Origin of Period
+始点=Start Point
+終点=End Point
+始点近くのグリッド(BPMグリッド)=Nearest Grid at Start (BPM Grid)
+終点近くのグリッド(BPMグリッド)=Nearest Grid at End (BPM Grid)
+サンプル位置%=Sample Position (%)
+中心位置%=Center Position (%)
 乱数シード=Random Seed
 
 [コマ落ちランダム(秒)@Basic_S]
@@ -1323,6 +1528,7 @@ BPMグリッド(小節線)=BPM Grid (Measure)
 モード=Mode
 通常=Normal
 往復=Back and Forth
+反転往復=Flip Back and Forth
 
 [時間制御繰り返し(秒)@Basic_S]
 時間制御繰り返し(秒)@Basic_S=Repeat Time Control (Second)@Basic_S

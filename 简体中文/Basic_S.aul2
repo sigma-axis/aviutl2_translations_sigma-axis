@@ -222,6 +222,13 @@ effect.name=可替换各像素的颜色分量，将红、绿、蓝及Alpha值交
 [Tips.色オーバーフロー修正@Basic_S]
 effect.name=将颜色分量(必要时)矫正到 0%～100% 的范围内。
 
+[ガンマ補正切り替え@Basic_S]
+; ガンマ補正切り替え@Basic_S=Toggle Gamma Correction@Basic_S
+; ガンマ補正解除=Disable Gamma Correction
+
+[Tips.ガンマ補正切り替え@Basic_S]
+; effect.name=Converts gamma-corrected RGB to linear RGB, and vice versa.
+
 [回転中心@Basic_S]
 回転中心@Basic_S=旋转中心@Basic_S
 
@@ -232,6 +239,8 @@ effect.name=移动物件的旋转中心。
 回転中心アンカー指定@Basic_S=锚点指定旋转中心@Basic_S
 アンカー範囲=锚点范围
 空間=空间
+; 平面(画面基準)=Plane (Screen-Based)
+; 空間(画面基準)=Space (Screen-Based)
 相対指定=相对指定
 その他=其他
 
@@ -536,7 +545,158 @@ effect.name=角部为直角的描边。
 [Tips.内側シャドウ@Basic_S]
 effect.name=渲染物件自身外侧落下阴影的效果。
 
+[合成@Basic_S]
+; 合成@Basic_S=Composition@Basic_S
+; 種類=Type
+画像ファイル=图像文件
+動画ファイル=视频文件
+テキスト=文本
+図形=图形
+; 別レイヤー=Another Layer
+画像バッファ=图像缓存
+; ファイル=File
+; 動画ファイル設定=Video File Settings
+再生開始秒=播放位置(秒)
+再生速度=播放速度
+ループ再生=循环播放
+フォント設定=文本设置
+サイズ=尺寸
+フォント=字体
+文字色=文字颜色
+影・縁色=阴影/描边颜色
+文字装飾=文本样式
+標準文字=标准文字
+影付き文字=文字带阴影
+影付き文字(薄)=文字带阴影(薄)
+縁取り文字=文字带描边
+縁取り文字(細)=文字带描边(细)
+縁取り文字(太)=文字带描边(粗)
+縁取り文字(角)=文字带描边(尖锐)
+太字=粗体
+; 斜体=Italic
+書式設定=格式设置
+字間=字间距
+行間=行间距
+表示速度=显示速度
+文字揃え=对齐
+左寄せ[上]=左对齐[上]
+中央揃え[上]=中央对齐[上]
+右寄せ[上]=右对齐[上]
+左寄せ[中]=左对齐[中]
+中央揃え[中]=中央对齐[中]
+右寄せ[中]=左对齐[中]
+左寄せ[下]=左对齐[下]
+中央揃え[下]=中央对齐[下]
+右寄せ[下]=右对齐[下]
+縦書 上寄[右]=竖写 向上[右]
+縦書 中央[右]=竖写 中央[右]
+縦書 下寄[右]=竖写 向下[右]
+縦書 上寄[中]=竖写 向上[中]
+縦書 中央[中]=竖写 中央[中]
+縦書 下寄[中]=竖写 向下[中]
+縦書 上寄[左]=竖写 向上[左]
+縦書 中央[左]=竖写 中央[左]
+縦書 下寄[左]=竖写 向下[左]
+; 図形設定=Figure Settings
+図形の種類=图形种类
+サイズ=尺寸
+縦横比=长宽比
+ライン幅=线宽
+色=颜色
+角を丸くする=圆角化
+レイヤー位置=图层位置
+絶対指定=绝对指定
+相対指定=相对指定
+番号=序号
+復元項目=恢复属性
+フィルタ効果=滤镜效果
+位置の復元=恢复坐标
+回転拡大の復元=恢复旋转&缩放率
+透明度の復元=恢复透明度
+; バッファ設定=Buffer Settings
+; バッファの種類=Buffer Type
+このオブジェクト=该物件
+フレームバッファ=帧缓存
+仮想バッファ=虚拟缓存
+一時キャッシュ=临时缓存
+; 長期キャッシュ=Long-Term Cache
+; 回転中心を維持=Keep Rotation Center
+; アルファチャンネルを維持=Keep Alpha Channel
+; フレームバッファをクリア=Clear Frame Buffer
+キャッシュ名=缓存名称
+; 位置や回転を復元=Restore Position/Scale/Rotation
+; 「長期キャッシュ」や「位置や回転を復元」には InlineScene_S が必要です．="Long-Term Cache" and "Restore Position/Scale/Rotation" require InlineScene_S.
+
+描画=渲染
+アンカー基準=锚点基准
+回転中心=旋转中心
+; 左上=Top Left
+; 上=Top
+; 右上=Top Right
+; 左=Left
+; 中央=Center
+; 右=Right
+; 左下=Bottom Left
+; 下=Bottom
+; 右下=Bottom Right
+拡大率=缩放率
+回転=旋转
+サイズ固定=固定尺寸
+配置=分布
+補間なし=无插值
+画像ループ=图像拼贴
+なし=无
+横=水平
+縦=垂直
+縦横=四方
+; 合成=Composition
+モード=模式
+前方から合成=从前方合成
+前方から合成(クリッピング)=从前方合成(裁剪)
+後方から合成=从后方合成
+後方から合成(クリッピング)=从后方合成(裁剪)
+アルファ値を乗算=乘以Alpha值
+色情報を上書き=覆盖颜色信息
+輝度をアルファ値として上書き=将亮度作为Alpha值覆盖
+輝度をアルファ値として乗算=将亮度作为Alpha值相乘
+合成モード=混合模式
+通常=正常
+加算=相加
+減算=相减
+乗算=相乘
+スクリーン=滤色
+オーバーレイ=覆盖
+比較(明)=对比(明)
+比較(暗)=对比(暗)
+輝度=亮度
+; 色差=Chrominance
+陰影=阴影
+; 明暗=Light Dark
+差分=反差
+追加効果=追加效果
+追加のフィルタ効果=追加滤镜效果
+後続フィルタ=后续滤镜
+スクリプト実行=运行脚本
+追加スクリプト=追加脚本
+その他=其他
+
+[Tips.合成@Basic_S]
+; effect.name=Combines images, videos, figures, text, and more with the object.
+; video::再生速度=The playback position is calculated using the simple formula: elapsed time × playback speed.\nSo changing the playback speed during playback may cause jumps.
+; fig::図形の種類=Click the button to select an SVG file as well.
+; fig::縦横比=Positive: vertically long / Negative: horizontally long
+; buff::キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
+; 追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.\nThe range of "Subsequent Filters" can be delimited with "Addional Filters Until This".\n"Subsequent Filters" has no effect for filter objects.
+; 追加スクリプト=The following variables are also available in the script:\nX, Y, zoom, rotate, alpha, src_w, src_h
+
+[追加フィルタここまで@Basic_S]
+; 追加フィルタここまで@Basic_S=Addional Filters Until This@Basic_S
+
+[Tips.追加フィルタここまで@Basic_S]
+; effect.name=Limits the range of "Subsequent Filters".
+
 [画像ファイル合成@Basic_S]
+; このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 画像ファイル合成@Basic_S=图像文件合成@Basic_S
 画像ファイル=图像文件
 描画=渲染
@@ -583,6 +743,7 @@ effect.name=以多种方式将图像文件混合到当前物件上。无法加�
 追加のフィルタ効果=混合前可对加载的图像应用滤镜效果。
 
 [動画ファイル合成@Basic_S]
+; このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 動画ファイル合成@Basic_S=视频文件合成@Basic_S
 動画ファイル=视频文件
 再生設定=播放设置
@@ -634,6 +795,7 @@ effect.name=以多种方式将视频文件混合到当前物件上。无法加�
 追加のフィルタ効果=混合前可对加载的图像应用滤镜效果。
 
 [テキスト合成@Basic_S]
+; このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 テキスト合成@Basic_S=文本合成@Basic_S
 テキスト=文本
 フォント設定=文本设置
@@ -716,6 +878,7 @@ effect.name=以多种方式将文本混合到物件上，例如在物件上叠�
 追加のフィルタ効果=混合前可对加载的图像应用滤镜效果。
 
 [図形合成@Basic_S]
+; このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 図形合成@Basic_S=图形混合@Basic_S
 図形の種類=图形种类
 サイズ=尺寸
@@ -768,6 +931,7 @@ effect.name=以多种方式将图形或SVG文件混合到物件上。
 追加のフィルタ効果=混合前可对加载的图像应用滤镜效果。
 
 [画像バッファ合成@Basic_S]
+; このスクリプトは「合成」に統合されたため非推奨です．=This script is deprecated because it has been integrated into "Composition".
 画像バッファ合成@Basic_S=图像缓存合成@Basic_S
 バッファ=缓存
 仮想バッファ=虚拟缓存
@@ -1078,6 +1242,27 @@ BPMグリッド(小節線)=BPM网格(小节线)
 終点近くのグリッド(BPMグリッド)=结束点附近的网格(BPM网格)
 デューティ比%=负载循环(%)
 
+[時間制御コマ落ち反復@Basic_S]
+; 時間制御コマ落ち反復@Basic_S=Repeat Discrete Time Control@Basic_S
+周期の単位=周期单位
+; 秒=Second
+フレーム=帧
+; 回数=Count
+BPMグリッド(拍数線)=BPM网格(节拍线)
+BPMグリッド(小節線)=BPM网格(小节线)
+; 周期=Period
+; 周期(倍率)=Period (Multiplier)
+; 周期(分母)=Period (Denominator)
+周期ずれ%=周期偏移(%)
+周期の起点=周期原点
+始点=起始点
+終点=结束点
+始点近くのグリッド(BPMグリッド)=起始点附近的网格(BPM网格)
+終点近くのグリッド(BPMグリッド)=结束点附近的网格(BPM网格)
+サンプル位置%=采样位置(%)
+; 中心位置%=Center Position (%)
+デューティ比%=负载循环(%)
+
 [コマ落ち反復(秒)@Basic_S]
 コマ落ち反復(秒)@Basic_S=丢帧重复(秒)@Basic_S
 周期ずれ%=周期偏移(%)
@@ -1123,6 +1308,27 @@ BPMグリッド(小節線)=BPM网格(小节数)
 終点=结束点
 始点近くのグリッド(BPMグリッド)=起始点附近的网格(BPM网格)
 終点近くのグリッド(BPMグリッド)=结束点附近的网格(BPM网格)
+乱数シード=随机种子
+
+[時間制御コマ落ちランダム@Basic_S]
+; 時間制御コマ落ちランダム@Basic_S=Random Discrete Time Control@Basic_S
+周期の単位=周期单位
+; 秒=Second
+フレーム=帧
+; 回数=Count
+BPMグリッド(拍数線)=BPM网格(节拍数)
+BPMグリッド(小節線)=BPM网格(小节数)
+; 周期=Period
+; 周期(倍率)=Period (Multiplier)
+; 周期(分母)=Period (Denominator)
+周期ずれ%=周期偏移(%)
+周期の起点=周期原点
+始点=起始点
+終点=结束点
+始点近くのグリッド(BPMグリッド)=起始点附近的网格(BPM网格)
+終点近くのグリッド(BPMグリッド)=结束点附近的网格(BPM网格)
+サンプル位置%=采样位置(%)
+; 中心位置%=Center Position (%)
 乱数シード=随机种子
 
 [コマ落ちランダム(秒)@Basic_S]
@@ -1192,6 +1398,7 @@ BPMグリッド(小節線)=BPM网格(小节数)
 モード=模式
 通常=正常
 往復=往复
+; 反転往復=Flip Back and Forth
 
 [時間制御繰り返し(秒)@Basic_S]
 時間制御繰り返し(秒)@Basic_S=重复时间控制(秒)@Basic_S
