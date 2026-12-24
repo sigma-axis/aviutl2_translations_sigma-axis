@@ -1,6 +1,6 @@
 ;===============================================================
 ; Target: PageRoll_S (https://github.com/sigma-axis/aviutl2_script_PageRoll_S)
-; Target Version: v1.22
+; Target Version: v1.30
 ; Language: <Language Name>
 ; Translator(s):
 ;   <Name1>
@@ -14,32 +14,46 @@
 角度=Angle
 太さ=Thickness
 カメラ設定=Camera Settings
-視点X=X-Viewpoint
-視点Y=Y-Viewpoint
+視点X=Viewpoint X
+視点Y=Viewpoint Y
+アンカー基準=Anchor Origin
+回転中心=Rotation Center
+左上=Top Left
+上=Top
+右上=Top Right
+左=Left
+中央=Center
+右=Right
+左下=Bottom Left
+下=Bottom
+右下=Bottom Right
 視野角=Field of View
 陰影=Shadow Intensity
 領域外も描画=Extend Drawing Area
-裏地設定=Lining Settings
-裏地種類=Lining Type
+裏地設定=Back Side Settings
+裏地種類=Back Type
 元画像/画像ファイル=Original / Image File
 フレームバッファ=Frame Buffer
 仮想バッファ=Temporal Buffer
-一時キャッシュ=Temporal Cache
-裏地画像=Lining Image
+一時キャッシュ=Temporary Cache
+単色=Solid Color
+裏地画像=Back Image
 キャッシュ名=Cache Name
-裏地向き=Lining Orientation
+裏地色=Back Color
+裏地向き=Back Orientation
 通常=Normal
 左右反転=Flip Horizontally
 上下反転=Flip Vertically
 180°反転=180° Flip
+表地でクリップ=Clip by Front
 その他=Misc
 
 [Tips.PageRoll_S]
-effect.name=Rolls up the image like a page
-角度=Specifies the angle of the direction. Zero is toward up, positive goes clockwise.
-領域外も描画=Extends the drawing area if the rolled portion extends beyond the original image size.
-裏地画像=Uses the original image if not specified.
-キャッシュ名=The part "---" of the cache name "cache:---". Valid only if "Temporal Cache" is selected in "Lining Type".
+effect.name=Curls the image like a page.
+角度=Sets the roll direction. 0 points upward; positive angles rotate clockwise.
+領域外も描画=Extends the drawing area if the rolled portion extends beyond the original image bounds.
+裏地画像=Uses the original image if none is specified.
+キャッシュ名=The part "---" of the cache name "cache:---". Only used when "Temporary Cache" is selected for "Back Side Type".
 
 
 ;===============================
@@ -47,31 +61,36 @@ effect.name=Rolls up the image like a page
 ;===============================
 [PageRoll_S(シーンチェンジ)]
 PageRoll_S(シーンチェンジ)=PageRoll_S (Transition)
+進捗=Progress
+反転=Invert
 角度=Angle
 太さ=Thickness
 カメラ設定=Camera Settings
-視点X=X-Viewpoint
-視点Y=Y-Viewpoint
+視点X=Viewpoint X
+視点Y=Viewpoint Y
 視野角=Field of View
 陰影=Shadow Intensity
-裏地設定=Lining Settings
-裏地=Lining
+裏地設定=Back Side Settings
+裏地=Back Side
 上側=Over
-下側=Underneath
-指定画像=Specified Image
+下側=Under
+指定画像=Custom Image
 仮想バッファ=Temporal Buffer
-一時キャッシュ=Temporal Cache
-裏地画像=Lining Image
+一時キャッシュ=Temporary Cache
+単色=Solid Color
+裏地画像=Back Image
 キャッシュ名=Cache Name
-裏地向き=Lining Orientation
+裏地色=Back Color
+裏地向き=Back Orientation
 通常=Normal
 左右反転=Flip Horizontally
 上下反転=Flip Vertically
 180°反転=180° Flip
-反転=Invert
+表地でクリップ=Clip by Front
 その他=Misc
 
 [Tips.PageRoll_S(シーンチェンジ)]
-effect.name=Rolls up the image like a page for scene transitions
-角度=Specifies the angle of the direction. Zero is toward up, positive goes clockwise.
-キャッシュ名=The part "---" of the cache name "cache:---". Valid only if "Temporal Cache" is selected in "Lining".
+effect.name=Curls the image like a page to transition between scenes.
+進捗=Sets the transition progress from 0 to 100%, with easing over time.
+角度=Sets the roll direction. 0 points upward; positive angles rotate clockwise.
+キャッシュ名=The part "---" of the cache name "cache:---". Only used when "Temporary Cache" is selected for "Back Side Type".
