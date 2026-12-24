@@ -62,6 +62,10 @@ Currently this repository contains files for the following languages. Note that 
 
 ##  Update History
 
+- **r68** (2026-12-24)
+
+  - \[English\] Fixed some wrong translation for [PageRoll_S](https://github.com/sigma-axis/aviutl2_script_PageRoll_S).
+
 - **r67** (2026-12-24)
 
   - \[English\] Updated translation for [PageRoll_S](https://github.com/sigma-axis/aviutl2_script_PageRoll_S) to match v1.30.
