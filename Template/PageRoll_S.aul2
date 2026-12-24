@@ -53,7 +53,7 @@ effect.name=Curls the image like a page.
 角度=Sets the roll direction. 0 points upward; positive angles rotate clockwise.
 領域外も描画=Extends the drawing area if the rolled portion extends beyond the original image bounds.
 裏地画像=Uses the original image if none is specified.
-キャッシュ名=The part "---" of the cache name "cache:---". Only used when "Temporary Cache" is selected for "Back Side Type".
+キャッシュ名=The part "---" of the cache name "cache:---". Only used when "Temporary Cache" is selected for "Back Type".
 
 
 ;===============================
@@ -71,7 +71,7 @@ PageRoll_S(シーンチェンジ)=PageRoll_S (Transition)
 視野角=Field of View
 陰影=Shadow Intensity
 裏地設定=Back Side Settings
-裏地=Back Side
+裏地=Back Type
 上側=Over
 下側=Under
 指定画像=Custom Image
@@ -93,4 +93,4 @@ PageRoll_S(シーンチェンジ)=PageRoll_S (Transition)
 effect.name=Curls the image like a page to transition between scenes.
 進捗=Sets the transition progress from 0 to 100%, with easing over time.
 角度=Sets the roll direction. 0 points upward; positive angles rotate clockwise.
-キャッシュ名=The part "---" of the cache name "cache:---". Only used when "Temporary Cache" is selected for "Back Side Type".
+キャッシュ名=The part "---" of the cache name "cache:---". Only used when "Temporary Cache" is selected for "Back Type".
