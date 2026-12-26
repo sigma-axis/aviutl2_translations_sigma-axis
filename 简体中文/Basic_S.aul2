@@ -519,6 +519,43 @@ effect.name=以像素小数精度进行模糊。
 effect.name=角部为直角的描边。
 縦横比=正值=垂直长 / 负值=水平长
 
+[ドロップシャドウ@Basic_S]
+; ドロップシャドウ@Basic_S=Drop Shadow@Basic_S
+濃さ=浓度
+拡散=扩散度
+影色=阴影颜色
+影色強さ=颜色强度
+描画設定=渲染设置
+影を別オブジェクトで描画=阴影转为物件
+合成モード=混合模式
+元の合成モード=元混合模式
+通常=正常
+加算=相加
+減算=相减
+乗算=相乘
+スクリーン=滤色
+オーバーレイ=覆盖
+比較(明)=对比(明)
+比較(暗)=对比(暗)
+輝度=亮度
+陰影=阴影
+差分=反差
+パターン画像設定=图案图像设置
+パターン画像=图案图像
+画像X=图像X
+画像Y=图像Y
+; 基準位置=Origin
+元画像=源图像
+; 影部分=Shadow
+その他=其他
+; ぼかしの種類=Blur Type
+; 矩形分布=Box
+; 三角分布=Triangular
+ガウス分布=高斯分布
+
+[Tips.ドロップシャドウ@Basic_S]
+; effect.name=A drop shadow effect with darker shadow support, pattern images, and blend modes.
+
 [内側シャドウ@Basic_S]
 内側シャドウ@Basic_S=内阴影@Basic_S
 濃さ=浓度
@@ -540,7 +577,14 @@ effect.name=角部为直角的描边。
 パターン画像=图案图像
 画像X=图像X
 画像Y=图像Y
+; 基準位置=Origin
+元画像=源图像
+; 影部分=Shadow
 その他=其他
+; ぼかしの種類=Blur Type
+; 矩形分布=Box
+; 三角分布=Triangular
+ガウス分布=高斯分布
 
 [Tips.内側シャドウ@Basic_S]
 effect.name=渲染物件自身外侧落下阴影的效果。
@@ -671,7 +715,7 @@ effect.name=渲染物件自身外侧落下阴影的效果。
 輝度=亮度
 ; 色差=Chrominance
 陰影=阴影
-; 明暗=Light Dark
+; 明暗=Light/Dark
 差分=反差
 追加効果=追加效果
 追加のフィルタ効果=追加滤镜效果
@@ -683,9 +727,9 @@ effect.name=渲染物件自身外侧落下阴影的效果。
 [Tips.合成@Basic_S]
 ; effect.name=Combines images, videos, figures, text, and more with the object.
 ; video::再生速度=The playback position is calculated using the simple formula: elapsed time × playback speed.\nSo changing the playback speed during playback may cause jumps.
-; fig::図形の種類=Click the button to select an SVG file as well.
+fig::図形の種類=点击按钮也可选择SVG文件。
 ; fig::縦横比=Positive: vertically long / Negative: horizontally long
-; buff::キャッシュ名=The part "---" of the cache name "cache:---". Valid only for "Temporary Cache".
+buff::キャッシュ名=缓存名称“cache:---”中的“---”部分。仅在指定临时缓存时有效。
 ; 追加のフィルタ効果=Before composition, filter effects can be applied to the loaded image.\nThe range of "Subsequent Filters" can be delimited with "Addional Filters Until This".\n"Subsequent Filters" has no effect for filter objects.
 ; 追加スクリプト=The following variables are also available in the script:\nX, Y, zoom, rotate, alpha, src_w, src_h
 

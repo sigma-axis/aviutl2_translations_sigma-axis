@@ -50,7 +50,7 @@ Currently this repository contains files for the following languages. Note that 
 
   http://spring-fragrance.mints.ne.jp/aviutl
 
-  - Confirmed working with: `2.1.23`
+  - Confirmed working with: `2.1.24`
 
 ##  Installation
 
@@ -61,6 +61,10 @@ Currently this repository contains files for the following languages. Note that 
 1.  Select the language from the language settings menu.
 
 ##  Update History
+
+- **r69** (2026-12-27)
+
+  - \[English\] Updated translation for [Basic_S](https://github.com/sigma-axis/aviutl2_script_Basic_S) to match v3.10.
 
 - **r68** (2026-12-24)
 
