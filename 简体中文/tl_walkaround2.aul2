@@ -22,7 +22,12 @@ BPM移動分母:=BPM移动分母:
 秒=秒
 フレーム=帧
 オブジェクト選択時にレイヤーも選択=选中物件时同时选中图层
-オブジェクト選択時にスクロール追従=选中物件时滚动至该物件
+オブジェクト選択時にスクロール追従:=选中物件时滚动至该物件:
+;時間方向=Scroll Time
+;レイヤー方向=Scroll Layer
+
+[TLショトカ移動2]
+TLショトカ移動2=TL编辑点移动2
 
 左の中間点(レイヤー)=左侧中间点(图层)
 右の中間点(レイヤー)=右侧中间点(图层)
@@ -116,6 +121,16 @@ BPM移動分母:=BPM移动分母:
 選択オブジェクトの終点を伸ばす=延长选中物件的结束点
 選択オブジェクトの始点を現在フレームに伸ばす=将选中对象的起始点延长到当前帧
 選択オブジェクトの終点を現在フレームに伸ばす=将选中对象的结束点延长到当前帧
+
+;範囲内の中間点を全て削除=Remove All Intermediate Points in Range
+;中間点を全て削除=Remove All Intermediate Points
+;左側の中間点を全て削除=Remove Intermediate Points on Left
+;右側の中間点を全て削除=Remove Intermediate Points on Right
+
+;中間点をコピー=Copy Intermediate Points
+;中間点貼り付け=Paste Intermediate Points
+;現在フレームから中間点貼り付け=Paste Intermediate Points from Current Frame
+;ここから中間点貼り付け=Paste Intermediate Points from Here
 
 オブジェクトを右へ複製=向右复制物件
 

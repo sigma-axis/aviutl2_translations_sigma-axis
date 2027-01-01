@@ -62,6 +62,10 @@ Currently this repository contains files for the following languages. Note that 
 
 ##  Update History
 
+- **r70** (2027-01-01)
+
+  - \[English\] Updated translation for [TL Walkaround 2](https://github.com/sigma-axis/aviutl2_tl_walkaround2) to match v2.40.
+
 - **r69** (2026-12-27)
 
   - \[English\] Updated translation for [Basic_S](https://github.com/sigma-axis/aviutl2_script_Basic_S) to match v3.10.
@@ -417,7 +421,7 @@ This program is licensed under the BSD 2-Clause License.
 ```
 BSD 2-Clause License
 
-Copyright (c) 2026, sigma-axis
+Copyright (c) 2026-2027, sigma-axis
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:

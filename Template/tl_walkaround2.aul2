@@ -1,6 +1,6 @@
 ;===============================================================
 ; Target: TL Walkaround 2 (https://github.com/sigma-axis/aviutl2_tl_walkaround2)
-; Target Version: v2.30
+; Target Version: v2.40
 ; Language: <Language Name>
 ; Translator(s):
 ;   <Name1>
@@ -23,7 +23,12 @@ BPM移動分母:=Move N-th BPM Grid:
 秒=Seconds
 フレーム=Frames
 オブジェクト選択時にレイヤーも選択=Select Layer When Selecting Object
-オブジェクト選択時にスクロール追従=Scroll to Object When Selecting
+オブジェクト選択時にスクロール追従:=Scroll to Object When Selecting:
+時間方向=Scroll Time
+レイヤー方向=Scroll Layer
+
+[TLショトカ移動2]
+TLショトカ移動2=TL Walkaround 2
 
 左の中間点(レイヤー)=Left Intermediate Point (Layer)
 右の中間点(レイヤー)=Right Intermediate Point (Layer)
@@ -117,6 +122,16 @@ BPM移動分母:=Move N-th BPM Grid:
 選択オブジェクトの終点を伸ばす=Extend the End of Selected Objects
 選択オブジェクトの始点を現在フレームに伸ばす=Extend the Start of Selected Objects to Cursor
 選択オブジェクトの終点を現在フレームに伸ばす=Extend the End of Selected Objects to Cursor
+
+範囲内の中間点を全て削除=Remove All Intermediate Points in Range
+中間点を全て削除=Remove All Intermediate Points
+左側の中間点を全て削除=Remove Intermediate Points on Left
+右側の中間点を全て削除=Remove Intermediate Points on Right
+
+中間点をコピー=Copy Intermediate Points
+中間点貼り付け=Paste Intermediate Points
+現在フレームから中間点貼り付け=Paste Intermediate Points from Current Frame
+ここから中間点貼り付け=Paste Intermediate Points from Here
 
 オブジェクトを右へ複製=Duplicate Object to Right
 
